@@ -1,0 +1,11 @@
+.DS_Store
+build/
+cmake-build-*/
+.vscode/
+.idea/
+*.o
+*.out
+*.exe
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
